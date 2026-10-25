@@ -6,6 +6,11 @@ metapackage.
 
 ## Critical Rules
 
+Before related Neurocast rollout or release qualification work, read the
+[2026-10-25 vacation hold handoff](2026-10-25_vacation_release_hold_handoff.md).
+The owner postponed the new client/backend rollout; existing versions remain
+in use until explicit owner resumption. This does not request a test-suite release.
+
 ### Branch and Git Workflow
 
 Work only on `main`. If another branch is absolutely necessary, stop and ask
