@@ -6,10 +6,11 @@ metapackage.
 
 ## Critical Rules
 
-Before related Neurocast rollout or release qualification work, read the
-[2026-10-25 vacation hold handoff](2026-10-25_vacation_release_hold_handoff.md).
-The owner postponed the new client/backend rollout; existing versions remain
-in use until explicit owner resumption. This does not request a test-suite release.
+The Slava REAPER Test Suite is a separate 1.0.2 metapackage. Neurocast Tools
+0.1.11 takes four license notice texts from this repository at the pinned
+commit. The owner paused its personal MVSEP credit work in the Lua client and
+backend. There is no related test-suite release or qualification to perform.
+See the [downstream release and hold](https://github.com/Logutin/reaper-reapack-neurocast-tools/blob/main/docs/2026-12-01_package_0.1.11.md#paused-mvsep-work).
 
 ### Branch and Git Workflow
 

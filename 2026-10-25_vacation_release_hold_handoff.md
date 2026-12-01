@@ -1,5 +1,7 @@
 # Related Neurocast release hold — 2026-10-25
 
+> **December 1, 2026.** The October vacation hold is historical. Neurocast Tools 0.1.11 ships DOCX and ElevenLabs updates. Its personal MVSEP credit work is paused. This repository still supplies four pinned license notices and publishes its own 1.0.2 test suite. [Downstream release record](https://github.com/Logutin/reaper-reapack-neurocast-tools/blob/main/docs/2026-12-01_package_0.1.11.md)
+
 > **Source snapshot warning:** this handoff records the owner's decision and
 > repository observations on 2026-10-25. Recheck current source and explicit
 > authorization before later test or release operations.
